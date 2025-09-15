@@ -20,13 +20,13 @@ export const PROMPTS: Prompt[] = [
   },
   {
     id: 4,
-    title: 'Modern Elevator (White Outfit)',
-    prompt: `${PROMPT_PREFIX}The subject stands casually in a modern-style elevator with reflective metal walls. He wears an all-white oversized blazer over a light grey t-shirt and matching white trousers, holding a takeaway coffee cup. Lighting is dim and moody, creating an elegant, edgy atmosphere.`
+    title: 'Modern Elevator (Black Outfit)',
+    prompt: `${PROMPT_PREFIX}Edit the photo to be standing casually in a modern style elevator with reflective metal walls. He is wearing an all black outfit: a black suit and trousers, wearing sunglasses and holding a cup of take-away coffee. Elegant and edgy style with a mysterious feel. The dim lighting from the neon lights on the ceiling creates subtle shadows.`
   },
   {
     id: 5,
-    title: 'Black & White Urban Crowd',
-    prompt: `${PROMPT_PREFIX}A striking black-and-white medium shot of the subject, sharply dressed in a dark collared jacket over a t-shirt and pants. He stands still amidst a blurred, ghost-like crowd created with long exposure. His gaze is intense, directly at the viewer. The background shows blurred urban buildings. Mood: powerful, cinematic.`
+    title: 'Black & White Studio Portrait',
+    prompt: `${PROMPT_PREFIX}Create a black-and-white studio photo, featuring a young man sitting casually on a metal folding chair with his legs crossed. He is wearing a denim jacket, a dark t-shirt, straight-cut jeans, and black boots. The lighting is soft and minimal, producing sharp shadows and a moody atmosphere. His pose is relaxed, slightly leaning with one hand on the chair's backrest, his face turned to the side. The background is plain, with a simple and modern aesthetic.`
   },
   {
     id: 6,
@@ -45,8 +45,8 @@ export const PROMPTS: Prompt[] = [
   },
   {
     id: 9,
-    title: 'High-Fashion Editorial',
-    prompt: `${PROMPT_PREFIX}A stylish man in a sleek, all-black outfit poses confidently against a pitch-black background. He wears a tailored black suit, a black shirt with the top buttons open, and a subtle silver chain around his neck. He sports black sunglasses and a well-groomed beard, exuding charisma and mystery. A luxury wristwatch glints on his left wrist. The lighting is dramatic highlighting his facial features and casting sort shadows, creating a bold, high-fashion editorial look.`
+    title: 'Beach Café Vibe',
+    prompt: `${PROMPT_PREFIX}A realistic cinematic photo of the uploaded person sitting at a stylish outdoor café near the beach, palm trees in the background, reflections on large glass windows, relaxed modern vibe. The person is wearing casual stylish clothes (dark sweater or t-shirt, jeans, sunglasses), sitting comfortably on a chair holding a refreshing drink with mint and ice. Natural daylight, aesthetic cine tones, high quality, professional lifestyle photography, beach café ambiance.`
   },
   {
     id: 10,
@@ -56,6 +56,6 @@ export const PROMPTS: Prompt[] = [
   {
     id: 11,
     title: 'Dreamy Floral Portrait',
-    prompt: `${PROMPT_PREFIX}A cinematic close-up portrait with dreamy floral gaze. Scene: golden hour, filtered sunlight through wildflowers casting shadows on skin. Details: muted green palette, subtle film grain, 85mm lens f/1.4, sharp skin texture, delicate freckles, glossy lips, soft bokeh. Outfit: white off-shoulder shirt. Mood: dreamlike, natural.`
+    prompt: `${PROMPT_PREFIX}Create a softly lit portrait of the uploaded person standing indoors near a window with warm sunlight streaming through. Use a cinematic, golden-hour lighting style that highlights the face and hair with natural glow and soft shadows. The person should be wearing a loose, casual white shirt. The mood should feel calm, dreamy, and natural, with soft depth of field and a warm, intimate atmosphere.`
   }
 ];
