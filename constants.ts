@@ -15,8 +15,8 @@ export const PROMPTS: Prompt[] = [
   },
   {
     id: 3,
-    title: '35mm Film Editorial (Yellow Flowers I)',
-    prompt: `${PROMPT_PREFIX}A 35mm film-style editorial photograph of the subject standing outdoors next to a wall of blooming yellow flowers. He wears a loose blue denim shirt with a camera strap around his neck, gently holding a vintage camera. His head tilts upward, eyes closed, basking in soft sunlight filtering through the flowers. Mood: dreamy, cinematic.`
+    title: 'Stylish Bathroom Selfie',
+    prompt: `${PROMPT_PREFIX}Potret realistis seorang pria muda berdiri di kamar mandi modern bergaya minimalis, mengenakan setelan jas formal warna abu-abu gelap, kemeja putih, dan dasi hitam ramping. Pria tersebut memegang ponsel dengan tangan kanan sambil mengambil selfie di cermin, tangan kiri dimasukkan ke saku celana. Latar belakang berupa dinding keramik abu-abu mengkilap, wastafel putih di depan, pintu kaca buram, toilet modern di sisi kanan. Pencahayaan soft putih dari lampu langit-langit.`
   },
   {
     id: 4,
