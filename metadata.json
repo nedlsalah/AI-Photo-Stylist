@@ -1,0 +1,5 @@
+{
+  "name": "AI Photo Stylist",
+  "description": "An AI-powered photo editing application that transforms your portraits into 11 stunning, professionally-styled images using the Gemini API. Upload a photo and let the AI generate a diverse portfolio of high-resolution, artistically directed shots.",
+  "requestFramePermissions": []
+}
